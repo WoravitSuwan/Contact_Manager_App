@@ -30,6 +30,25 @@ note TEXT
 - sqflite
 - path_provider
 
+## Screenshots
+
+### Home Screen
+![Home](screenshots/home.png)
+
+### Add Contact
+![Add](screenshots/Add.png)
+
+### Edit Contact
+![Edit](screenshots/Edit.png)
+
+### Dropdown Group
+![Dropdown](screenshots/Dropdawn.png)
+
+### Notification
+![Notifier](screenshots/Notifier.png)
+
+----------------------
+
 ## วิธีรันโปรเจค
 flutter pub get
 flutter run
